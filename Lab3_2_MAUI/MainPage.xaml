@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab3_2_MAUI.MainPage"
+             Title="RadioButton Project"
+             BackgroundColor="LightBlue">
+
+    <Grid RowDefinitions="*,Auto">
+
+        <ScrollView Grid.Row="0">
+            <StackLayout Margin="10">
+
+                <Label Text="Работа с RadioButton"
+                       TextColor="Black"
+                       FontSize="50"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center" />
+
+                <Label Text="Какой Ваш любимый цвет?"
+                       FontAttributes="Bold"
+                       FontSize="20"
+                       TextColor="Brown" />
+
+                <RadioButton Content="Red"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             TextColor="Red"
+                             GroupName="colors"
+                             CheckedChanged="OnColorChanged" />
+
+                <RadioButton Content="Green"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             TextColor="Green"
+                             GroupName="colors"
+                             CheckedChanged="OnColorChanged" />
+
+                <RadioButton Content="Blue"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             TextColor="Blue"
+                             GroupName="colors"
+                             CheckedChanged="OnColorChanged" />
+
+                <RadioButton Content="Other"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             GroupName="colors"
+                             CheckedChanged="OnColorChanged" />
+
+                <Label x:Name="colorLabel"
+                       Text="Ваш любимый цвет:"
+                       FontAttributes="Bold"
+                       FontSize="20"
+                       TextColor="Brown" />
+
+                <Label Text="Какой Ваш любимый фрукт?"
+                       FontAttributes="Bold"
+                       FontSize="20"
+                       TextColor="DarkMagenta" />
+
+                <RadioButton Content="Apple"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             GroupName="fruits"
+                             CheckedChanged="OnFruitChanged" />
+
+                <RadioButton Content="Banana"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             GroupName="fruits"
+                             CheckedChanged="OnFruitChanged" />
+
+                <RadioButton Content="Pineapple"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             GroupName="fruits"
+                             CheckedChanged="OnFruitChanged" />
+
+                <RadioButton Content="Other"
+                             FontSize="16"
+                             FontAttributes="Bold"
+                             GroupName="fruits"
+                             CheckedChanged="OnFruitChanged" />
+
+                <Label x:Name="fruitLabel"
+                       Text="Ваш любимый фрукт:"
+                       FontAttributes="Bold"
+                       FontSize="20"
+                       TextColor="DarkMagenta" />
+
+            </StackLayout>
+        </ScrollView>
+
+        <Label Grid.Row="1"
+               Text="Sichev A.S. | Guselnikov M.K. | Polyakova M.A. &#10; Group 15.11 IST"
+               TextColor="Gold"
+               BackgroundColor="MidnightBlue"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               Padding="10" />
+
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:controls="clr-namespace:Lab3_6_MAUI"
+             x:Class="Lab3_6_MAUI.MainPage"
+             Title="Card Demonstration"
+             Padding="10">
+
+    <Grid RowDefinitions="*,Auto">
+
+        <ScrollView Grid.Row="0">
+            <StackLayout Spacing="6">
+
+                <controls:Card BorderColor="LightCoral"
+                               CardColor="LightGreen"
+                               CardTitle="Попов А.А."
+                               CardDescription="КТН, Доцент, Доцент кафедры Информатики"
+                               IconBackgroundColor="SlateGray"
+                               IconImageSource="monkey.png" />
+
+                <controls:Card BorderColor="Green"
+                               CardColor="Yellow"
+                               CardTitle="Калмыкова Т.Н."
+                               CardDescription="КЭН, доцент кафедры Информатики"
+                               IconBackgroundColor="SlateGray"
+                               IconImageSource="monkey.png" />
+
+                <controls:Card BorderColor="Purple"
+                               CardColor="Peru"
+                               CardTitle="Артемьев В.С."
+                               CardDescription="Старший преподаватель кафедры Информатики"
+                               IconBackgroundColor="SlateGray"
+                               IconImageSource="icon.png" />
+
+                <controls:Card BorderColor="Orange"
+                               CardColor="Teal"
+                               CardTitle="Неделькин А.А."
+                               CardDescription="Старший преподаватель кафедры Информатики"
+                               IconBackgroundColor="SlateGray"
+                               IconImageSource="icon.png" />
+
+            </StackLayout>
+        </ScrollView>
+
+        <Label Grid.Row="1"
+               Text="Sichev A.S. | Guselnikov M.K. | Polyakova M.A. &#10; Group 15.11 IST"
+               TextColor="Gold"
+               BackgroundColor="MidnightBlue"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               Padding="10" />
+
+    </Grid>
+
+</ContentPage>

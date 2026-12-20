@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab3_1_MAUI.MainPage"
+             BackgroundColor="Beige"
+             Padding="0,100,0,0"
+             Title="CheckBox Project">
+
+    <Grid RowDefinitions="*,Auto">
+
+        <Grid Grid.Row="0"
+              Margin="20,35,20,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="0.25*" />
+                <ColumnDefinition Width="0.20*" />
+                <ColumnDefinition Width="0.35*" />
+                <ColumnDefinition Width="0.20*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="50" />
+                <RowDefinition Height="50" />
+                <RowDefinition Height="200" />
+            </Grid.RowDefinitions>
+
+            <Label Text="Italic:"
+                   TextColor="Black"
+                   FontAttributes="Bold"
+                   FontSize="16"
+                   VerticalOptions="Center" />
+
+            <CheckBox Grid.Column="1"
+                      CheckedChanged="OnItalic"
+                      VerticalOptions="Center" />
+
+            <Label Grid.Column="2"
+                   Text="Bold:"
+                   TextColor="Black"
+                   FontAttributes="Bold"
+                   FontSize="16"
+                   VerticalOptions="Center" />
+
+            <CheckBox Grid.Column="3"
+                      Color="Red"
+                      CheckedChanged="OnBold"
+                      VerticalOptions="Center" />
+
+            <Label Grid.Row="1"
+                   Text="Underline:"
+                   TextColor="Black"
+                   FontAttributes="Bold"
+                   FontSize="16"
+                   VerticalOptions="Center" />
+
+            <CheckBox Grid.Row="1"
+                      Grid.Column="1"
+                      Color="Green"
+                      CheckedChanged="OnUnderline"
+                      VerticalOptions="Center" />
+
+            <Label Grid.Row="1" Grid.Column="2"
+                   Text="Strikethrough:"
+                   TextColor="Black"
+                   FontAttributes="Bold"
+                   FontSize="16"
+                   VerticalOptions="Center" />
+
+            <CheckBox Grid.Row="1"
+                      Grid.Column="3"
+                      Color="Blue"
+                      CheckedChanged="OnStrikethrough"
+                      VerticalOptions="Center" />
+
+            <Label x:Name="label"
+                   Grid.Row="2"
+                   Grid.ColumnSpan="4"
+                   TextColor="Black"
+                   FontSize="30"
+                   HorizontalTextAlignment="Center"
+                   VerticalTextAlignment="Center"
+                   Text="Форматирование текста в элементе управления Label" />
+
+        </Grid>
+
+        <Label Grid.Row="1"
+               Text="Sichev A.S. | Guselnikov M.K. | Polyakova M.A. &#10; Group 15.11 IST"
+               TextColor="Gold"
+               BackgroundColor="MidnightBlue"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               Padding="10" />
+
+    </Grid>
+
+</ContentPage>

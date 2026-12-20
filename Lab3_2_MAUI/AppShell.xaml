@@ -1,0 +1,11 @@
+<Shell
+    x:Class="Lab3_2_MAUI.AppShell"
+    xmlns:local="clr-namespace:Lab3_2_MAUI"
+    Title="Lab3_2_MAUI">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
